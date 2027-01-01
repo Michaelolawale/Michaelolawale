@@ -2,7 +2,7 @@
 
 **Full-stack and Web3 developer in Lagos, Nigeria.** I build web apps, on-chain products and WordPress sites, and I do the technical SEO that helps people find them.
 
-I'm most interested in payments, savings and marketplaces, especially products shaped by how people in Nigeria already trade and save. I also study Computer Sciences at Lagos State University.
+I'm most interested in payments, savings and marketplaces, especially products shaped by how people in Nigeria already trade and save. I also study Computer Science at Lagos State University of Science and Technology.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2E2163?style=for-the-badge)](https://mickydev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4B5358?style=for-the-badge)](https://www.linkedin.com/in/michael-olawale-micky)
